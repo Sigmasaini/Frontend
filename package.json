@@ -1,0 +1,12 @@
+{
+  "name": "cicd-frontend",
+  "version": "1.0.0",
+  "description": "Simple JS Frontend for CI/CD pipeline testing",
+  "main": "app.js",
+  "scripts": {
+    "start": "live-server --port=3000"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
